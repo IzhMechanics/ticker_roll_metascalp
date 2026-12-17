@@ -1,5 +1,5 @@
 # ticker_roll_metascalp
-# смена контрактов (перенос настроек + смена стаканов)
+## смена контрактов (перенос настроек + смена стаканов)
 
 Только stdlib: `sqlite3`, `urllib`, `tkinter`, `json`, `shutil`, `datetime`.
 
